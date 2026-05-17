@@ -1,0 +1,113 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام إدارة الصيدلية الذكي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="app-container">
+
+        <header>
+            <h1>نظام إدارة الصيدلية</h1>
+
+            <div id="user-info">
+                <span id="welcome-msg"></span>
+                <button id="theme-toggle">تبديل المظهر</button>
+            </div>
+        </header>
+
+        <main>
+
+            <section id="add-medicine">
+
+                <h2>إضافة دواء جديد</h2>
+
+                <div class="input-group">
+
+                    <input type="text" id="med-name" placeholder="اسم الدواء">
+
+                    <input type="number" id="med-price" placeholder="السعر">
+
+                    <input type="number" id="med-stock" placeholder="الكمية">
+
+                    <button id="add-btn">إضافة للمخزن</button>
+
+                </div>
+
+                <p id="error-display" class="error"></p>
+
+                <p id="success-msg" class="success"></p>
+
+            </section>
+
+            <section id="stats">
+
+                <div class="card">
+                    إجمالي الأدوية:
+                    <span id="total-count">0</span>
+                </div>
+
+                <div class="card">
+                    قيمة المخزن:
+                    $<span id="total-value">0</span>
+                </div>
+
+            </section>
+
+            <section id="inventory">
+
+                <h2>المخزن الحالي</h2>
+
+                <div class="top-controls">
+
+                    <input type="text" id="search-input" placeholder="ابحث عن دواء...">
+
+                    <select id="sort-select">
+
+                        <option value="">ترتيب حسب</option>
+
+                        <option value="name">الاسم</option>
+
+                        <option value="price">السعر</option>
+
+                        <option value="stock">الكمية</option>
+
+                    </select>
+
+                </div>
+
+                <table id="med-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>الاسم</th>
+                            <th>السعر</th>
+                            <th>الكمية</th>
+                            <th>الإجراءات</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="med-list"></tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

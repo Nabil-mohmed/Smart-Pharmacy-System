@@ -1,0 +1,195 @@
+:root {
+
+    --primary-color: #2c3e50;
+    --secondary-color: #27ae60;
+    --danger-color: #e74c3c;
+    --light-bg: #f4f7f6;
+    --white: #ffffff;
+    --text-color: #333;
+
+}
+
+body.dark-mode {
+
+    --primary-color: #ecf0f1;
+    --light-bg: #1a1a1a;
+    --white: #2d2d2d;
+    --text-color: #f4f7f6;
+
+    background-color: #121212;
+    color: var(--text-color);
+
+}
+
+body {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-bg);
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+
+}
+
+header {
+
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 2rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+main {
+
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+
+}
+
+section {
+
+    background: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+
+}
+
+.input-group {
+
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
+}
+
+input,
+select {
+
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    flex: 1;
+
+}
+
+button {
+
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+    background-color: var(--secondary-color);
+    color: white;
+    font-weight: bold;
+
+}
+
+button:hover {
+
+    opacity: 0.8;
+
+}
+
+#theme-toggle {
+
+    background-color: transparent;
+    border: 1px solid white;
+
+}
+
+#stats {
+
+    display: flex;
+    gap: 20px;
+    background: transparent;
+
+}
+
+.card {
+
+    flex: 1;
+    background: var(--white);
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: bold;
+
+}
+
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+
+}
+
+th,
+td {
+
+    padding: 12px;
+    text-align: right;
+    border-bottom: 1px solid #eee;
+
+}
+
+th {
+
+    background-color: #f8f9fa;
+
+}
+
+.error {
+
+    color: red;
+    font-weight: bold;
+
+}
+
+.success {
+
+    color: green;
+    font-weight: bold;
+
+}
+
+.delete-btn {
+
+    background-color: var(--danger-color);
+
+}
+
+.edit-btn {
+
+    background-color: #3498db;
+
+}
+
+.sell-btn {
+
+    background-color: #9b59b6;
+
+}
+
+.top-controls {
+
+    display: flex;
+    gap: 10px;
+
+}
+
+.low-stock {
+
+    color: red;
+    font-size: 12px;
+    font-weight: bold;
+
+}
